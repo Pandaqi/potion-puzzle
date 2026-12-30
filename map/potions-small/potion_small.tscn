@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://cexeu6mapvef8" path="res://map/potions-small/potion-small-base.png" id="2_lfna1"]
 [ext_resource type="Texture2D" uid="uid://pvcxd84xe08l" path="res://map/potions-small/potion-small-overlay.png" id="3_i8yru"]
 [ext_resource type="Texture2D" uid="uid://bfo8crl8fjo6t" path="res://map/chunks/potion-chunks-spritesheet.png" id="4_i8yru"]
-[ext_resource type="Shader" uid="uid://ceg2wu0qgmgb3" path="res://puzzle-framework/effects/shaders/shine_animated.gdshader" id="4_lfna1"]
+[ext_resource type="Shader" uid="uid://ceg2wu0qgmgb3" path="res://puzzle-framework/parts/effects/shaders/shine_animated.gdshader" id="4_lfna1"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_i8yru"]
 shader = ExtResource("4_lfna1")

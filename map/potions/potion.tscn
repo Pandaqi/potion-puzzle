@@ -2,10 +2,10 @@
 
 [ext_resource type="Script" uid="uid://bb005xh5vpvso" path="res://map/potions/potion.gd" id="1_0bsar"]
 [ext_resource type="PackedScene" uid="uid://qthtu18xkcx5" path="res://map/potions/segments/potion_segment.tscn" id="2_0bsar"]
-[ext_resource type="AudioStream" uid="uid://d3v8u25xskc3a" path="res://puzzle-framework/game/sfx/error.ogg" id="3_8uuxj"]
+[ext_resource type="AudioStream" uid="uid://d3v8u25xskc3a" path="res://puzzle-framework/audio/sfx/error.ogg" id="3_8uuxj"]
 [ext_resource type="Texture2D" uid="uid://cvehxqseqpyat" path="res://map/potions/cork.png" id="3_hyfyq"]
 [ext_resource type="Texture2D" uid="uid://c3dwa4pi1n6eq" path="res://map/chunks/smiley-happy-sad.png" id="3_u78na"]
-[ext_resource type="AudioStream" uid="uid://cch0wwwcrfh4u" path="res://puzzle-framework/game/sfx/lock-unlock.ogg" id="4_4xx6i"]
+[ext_resource type="AudioStream" uid="uid://cch0wwwcrfh4u" path="res://puzzle-framework/audio/sfx/lock-unlock.ogg" id="4_4xx6i"]
 [ext_resource type="Texture2D" uid="uid://bfo8crl8fjo6t" path="res://map/chunks/potion-chunks-spritesheet.png" id="4_kpv8e"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0bsar"]

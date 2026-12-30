@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="PuzzleDifficulty" format=3 uid="uid://c6ygwhr85ge35"]
 
-[ext_resource type="Script" uid="uid://7a03fervi8xj" path="res://puzzle-framework/puzzle_difficulty.gd" id="1_33bcq"]
+[ext_resource type="Script" uid="uid://7a03fervi8xj" path="res://puzzle-framework/core/puzzle_difficulty.gd" id="1_33bcq"]
 
 [resource]
 script = ExtResource("1_33bcq")
