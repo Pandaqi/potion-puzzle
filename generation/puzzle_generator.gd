@@ -37,7 +37,7 @@ var potions : Array[PotionData]
 var solution : Array[Dictionary]
 
 func generate() -> void:
-	PuzzleFramework.apply_difficulty_settings(self)
+	PuzzleSettings.apply_difficulty_properties(self)
 	var counter := 0
 	while true:
 		print("PuzzleGenerator | Attempt " + str(counter))

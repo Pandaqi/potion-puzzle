@@ -9,8 +9,8 @@ var active := false
 var narrate := false
 
 func _ready() -> void:
-	active = PuzzleFramework.get_setting_value("show_tutorial") and PuzzleFramework.get_puzzle_difficulty_level() == PuzzleDifficulty.Difficulty.EASIEST
-	narrate = PuzzleFramework.get_setting_value("narrate_colors")
+	active = PuzzleSettings.get_value("show_tutorial") and PuzzleSettings.get_difficulty_level() == PuzzleDifficulty.Difficulty.EASIEST
+	narrate = PuzzleSettings.get_value("narrate_colors")
 
 func on_turn_changed(from:Potion, to:Potion, turn:int) -> void:
 	indicator.hide()
@@ -34,7 +34,7 @@ func highlight_move(p:Potion) -> void:
 		tween_active = null
 	
 	var mid_pos := 0.5 * (p.global_position + p.get_position_of_top())
-	tween_active = PuzzleTutorial.play_pointer_tween(indicator, mid_pos)
+	tween_active = PuzzleTween.play_pointer_tween(indicator, mid_pos)
 
 func disappear() -> void:
 	audio_explanation.stop()

@@ -26,10 +26,10 @@ var current_turn := 0
 var jump_tween_active : Tween
 
 static func uses_shapes() -> bool:
-	return PuzzleFramework.get_setting_value("puzzle_type") == "Shapes"
+	return PuzzleSettings.get_value("puzzle_type") == "Shapes"
 
 static func uses_colors() -> bool:
-	return PuzzleFramework.get_setting_value("puzzle_type") == "Colors"
+	return PuzzleSettings.get_value("puzzle_type") == "Colors"
 
 func play_chunk_transfer_tween(from:PotionData, chunk:ChunkData, to:PotionData) -> void:
 	if jump_tween_active:
@@ -82,7 +82,7 @@ func visualize(gen:PuzzleGenerator) -> void:
 	
 	commands = Commands.new(self)
 	add_child(commands)
-	game_menu.commands = commands
+	commands.prepare_for_play(self)
 	
 	for potion in gen.potions:
 		add_potion(potion)

@@ -72,7 +72,7 @@ func _on_mouse_exited() -> void:
 
 func set_focus(fc:bool) -> void:
 	is_current_target = fc
-	if PuzzleFramework.get_setting_value("wiggle_target") != true: return
+	if PuzzleSettings.get_value("wiggle_target") != true: return
 	if not fc: anim_player.stop(false)
 	else: anim_player.play("highlighted")
 
@@ -154,7 +154,7 @@ func refresh() -> void:
 		shape.set_position(to_local(get_position_of_top()) + Vector2.DOWN*50.0)
 	
 	# display cork if we're full
-	var should_show_cork : bool = PuzzleFramework.get_setting_value("show_cork")
+	var should_show_cork : bool = PuzzleSettings.get_value("show_cork")
 	cork_container.set_visible(should_show_cork)
 	if should_show_cork:
 		if data.is_full() and not was_full:
