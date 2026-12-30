@@ -88,8 +88,8 @@ static var shape_to_frame : Dictionary[ShapeName, int] = {
 }
 
 
-func _init(c:ColorName) -> void:
-	set_color(c)
+func _init(c:int = -1) -> void:
+	if c >= 0: set_color(c as ColorName)
 
 func add_constraint_equal(c:ChunkData) -> void:
 	constraints_equal.append(c)
