@@ -113,7 +113,7 @@ static func get_index_from_grid_pos(pos:Vector2i, grid_size:Vector2i) -> int:
 static func get_grid_pos_from_index(idx:int, grid_size:Vector2i) -> Vector2i:
 	return Vector2i(floori(idx / float(grid_size.y)), (idx % grid_size.y))
 
-static func get_direction_between(cell_from:CellData, cell_to:CellData) -> Direction:
+static func get_direction_between(cell_from:PuzzleCell, cell_to:PuzzleCell) -> Direction:
 	var vec := cell_to.pos - cell_from.pos
 	
 	var non_uniform_vector := vec.x != 0 and vec.y != 0 and absi(vec.x) != absi(vec.y)
@@ -205,6 +205,6 @@ func get_cells_between(start:PuzzleCell, end:PuzzleCell) -> Array[PuzzleCell]:
 func get_real_bounds(cell_size:Vector2) -> Rect2:
 	return Rect2(Vector2.ZERO, cell_size * Vector2(size))
 
-func is_edge(cell:CellData) -> bool:
+func is_edge(cell:PuzzleCell) -> bool:
 	var pos := cell.pos
 	return pos.x == 0 or pos.x == (size.x - 1) or pos.y == 0 or pos.y == (size.y - 1)
