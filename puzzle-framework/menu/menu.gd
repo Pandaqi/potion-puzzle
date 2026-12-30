@@ -13,7 +13,7 @@ class_name PuzzleMenu
 @export var button_back : TextureButton
 
 @export var button_settings : TextureButton
-@export var settings : PuzzleSettings
+@export var settings : PuzzleSettingsVisualizer
 
 func _ready() -> void:
 	animate_heading()
@@ -27,12 +27,13 @@ func _ready() -> void:
 	button_back.pressed.connect(_on_button_back_pressed)
 	button_settings.pressed.connect(_on_button_settings_pressed)
 	
+	heading.add_theme_font_override("font", PuzzleFramework.font_heading)
 	heading.set_text(PuzzleFramework.game_name)
 	
 	if OS.get_name() == "html5":
 		button_back.hide()
 	
-	if not PuzzleFramework.has_settings():
+	if not PuzzleSettings.has_settings():
 		button_settings.hide()
 	
 	credits.set_text("{game_name} v{game_version} | {game_tagline} | {creator_credit}".format({

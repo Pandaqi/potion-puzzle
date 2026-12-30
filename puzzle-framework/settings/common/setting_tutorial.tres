@@ -7,4 +7,5 @@ script = ExtResource("1_yr5vn")
 key = "show_tutorial"
 label = "Show Tutorial"
 default = true
+tooltip = "The easiest difficulty explains the game and guides you through the first steps of the solution."
 metadata/_custom_type_script = "uid://dhfd6mahjlglv"
